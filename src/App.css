@@ -35,4 +35,39 @@
   to {
     transform: rotate(360deg);
   }
+  
+}
+/* 🔥 GLOBAL MODERN SCROLLBAR (VERTICAL + HORIZONTAL) */
+/* APPLY TO BOTH HORIZONTAL + VERTICAL SCROLL AREA */
+.tableWrapper {
+  overflow: auto !important;
+  max-height: 400px;
+  padding-bottom: 6px;
+}
+
+.tableWrapper::-webkit-scrollbar {
+  width: 6px;   /* vertical */
+  height: 6px;  /* horizontal */
+}
+
+/* track */
+.tableWrapper::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+/* thumb */
+.tableWrapper::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #e23744, #ff6b6b);
+  border-radius: 10px;
+}
+
+.tableWrapper::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #e23744, #ff6b6b);
+  border-radius: 10px;
+}
+
+/* Hover */
+.tableWrapper::-webkit-scrollbar-thumb:hover {
+  background: #e23744;
 }
